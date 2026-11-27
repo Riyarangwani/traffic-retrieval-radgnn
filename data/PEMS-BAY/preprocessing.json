@@ -1,0 +1,10 @@
+{
+  "traffic_source": "raw\\PEMS-BAY\\pems-bay.h5",
+  "graph_source": "raw\\PEMS-BAY\\adj_mx.pkl",
+  "time_steps": 52116,
+  "sensors": 325,
+  "features": 2,
+  "missing_values_before_imputation": 0,
+  "imputation": "linear interpolation, then forward/backward fill",
+  "time_of_day_feature": true
+}

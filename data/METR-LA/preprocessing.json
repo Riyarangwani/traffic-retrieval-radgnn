@@ -1,0 +1,10 @@
+{
+  "traffic_source": "raw\\METR-LA\\metr-la.h5",
+  "graph_source": "raw\\METR-LA\\adj_mx.pkl",
+  "time_steps": 34272,
+  "sensors": 207,
+  "features": 2,
+  "missing_values_before_imputation": 0,
+  "imputation": "linear interpolation, then forward/backward fill",
+  "time_of_day_feature": true
+}
